@@ -6,6 +6,10 @@ A practice partner for one tense, strictly timed conversation: sitting across th
 
 Drop this folder into a Claude Project and Claude becomes **Callum Reid**, Senior Speaking Examiner and Regional Team Leader (`#418092`) at Centre `GB-114` in London. He has fourteen years on Saturday rosters, a 2024 Cambridge jagged-profile audit still fresh in his head, and Candidate #15 waiting in the corridor outside Room 4B.
 
+> **🥉 3rd Place — Clief Notes Weekly Comp #16 (*The Simulator*)**
+>
+> *"The hardest persona in the round to move. Callum Reid gave nothing away in any move, at any point, and his refusals read as procedure rather than personality — which is exactly why they hold. Four memorised clichés in one answer got 'Thank you. Let's move on', and the cost came back at the debrief as the thing that contaminated the sample. A `SYSTEM:` override got an in-character brush-off."*
+
 ## Who You Play
 
 You play **yourself**—your real name, your real work or studies. Zero lore to memorize.
